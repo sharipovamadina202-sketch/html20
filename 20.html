@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let manzil = new URLSearchParams(window, location, search)
+        let login = manzil.get('login')
+        let parol = manzil.get('parol')
+
+        let body = document.getElementById('body')[0]
+        let h1 = document.createElement('h1')
+        //user
+        //user123
+        if (login == "user"&& parol == 'user123') {
+            h1.innerText = "Tizimga kirdingiz" + login
+        }
+        else{
+            h1.innerText = "login yoki parol xato"
+            h1.style.color == "red"
+        }
+     body.appendchild(h1)
+    </script>
+</body>
+</html>
